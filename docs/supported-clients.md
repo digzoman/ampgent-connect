@@ -1,11 +1,11 @@
 # Capability and client matrix
 
-Status at documentation version 0.1.0-preview.1. Local synthetic tests are not live service or vendor interoperability evidence.
+Status at documentation version 0.1.0-preview.2. Local synthetic tests are not live service or vendor interoperability evidence.
 
 | Path | Current status | What to do |
 |---|---|---|
 | Manual skill, any chat or human | Instructions available; no server required | Use redacted inputs, prepare drafts and a checklist |
-| Human web interface | Local HTTP form workflows tested, partial UI; actual browser/mobile and live onboarding not verified | Use approved preview only; commercial operations unavailable |
+| Human web interface | Account, collaboration, referral, directory, privacy and administration screens tested locally in Chromium at phone and desktop widths with synthetic data; live onboarding and other browsers not verified | Use approved preview only; commercial operations unavailable |
 | Scoped HTTPS API | Implemented and locally tested on synthetic data, including the optional Node client | Use a permitted HTTP runtime and the API guide |
 | Codex or Claude Code | Proposed API path; fresh client onboarding not tested | Read the portable skill, use approved credentials in secure runtime storage |
 | Muse and other API-capable agents | Proposed API path; tool access and onboarding not verified | Inspect available tools; use manual path when HTTP/secret storage unavailable |
@@ -14,8 +14,8 @@ Status at documentation version 0.1.0-preview.1. Local synthetic tests are not l
 | Restricted GET | Default fixture; opt-in local synthetic account projection and history tested | Remote full context and named-client retrieval not available/verified |
 | Outbound mail | Simulated verification/invitations/notifications tested locally | No verified real delivery or quota claims |
 | Verified-mailbox context | Explicit human POST to own verified fake mailbox tested locally | No real provider delivery; use ordinary human forms |
-| Inbound replies, support forwarding | Planned, not implemented | Do not send commands by email |
-| Business listings, offers, referrals, commercial administration | Planned, not implemented | No submissions, payments or activation |
-| Native MCP | Not implemented | Do not configure an MCP endpoint; use the API/manual path |
+| Inbound replies, support forwarding | Implemented and locally tested with synthetic messages; real mail-provider authentication results and delivery not verified; not enabled anywhere | Do not send commands by email yet; use the web forms |
+| Business listings, offers, referrals, commercial administration | Implemented and locally tested on synthetic data (manual review and manual payment records only); no live offers, terms or payouts | No real submissions, payments or activation |
+| Native MCP | A minimal tool adapter over the same API is implemented and tested locally with synthetic JSON-RPC calls; no real MCP client has been tried and no public endpoint exists | Do not configure an endpoint yet; use the API/manual path |
 
 No native integration or third-party platform permission is implied by a client name. No external networking action is performed by the skill automatically. The underlying app is not publicly launched.

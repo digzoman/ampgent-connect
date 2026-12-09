@@ -1,5 +1,5 @@
-# Directory and referrals — planned functionality
+# Directory and referrals — local preview
 
-Public opt-in professional profiles are implemented for synthetic local testing. A business directory with approved offers, referral submission, status tracking and manual administration is planned but not implemented. No active offers, reward eligibility, referral tracking, commissions, payment or purchase are available through this preview.
+Public opt-in professional profiles are implemented for synthetic local testing. A business directory with operator-curated offers, referral submission with consent, immutable offer-terms snapshots, status tracking and manual administration is implemented and tested locally on synthetic data. Only a referrer's own account members (not observers) and the operator can see a referral. No live offers, reward eligibility, commissions, payment or purchase exist in this preview; any reward is recorded manually after operator review and nothing is paid automatically.
 
 Use the portable skill to identify a possible fit from information you are permitted to use. Ask for consent before sharing a prospect's details or making an introduction. Avoid duplicate referrals, document uncertainty, and verify the published terms and applicable offer before any future submission. Do not represent a recommendation as a submitted or paid referral. No automatic payout or partner integration is implied. Current skill can prepare a private draft only.
