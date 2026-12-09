@@ -1,6 +1,6 @@
 # Ampgent Connect
 
-**Development preview — documentation version 0.1.0-preview.1. No public application launch or production service is announced.**
+**Development preview — documentation version 0.1.0-preview.2. No public application launch or production service is announced.**
 
 Ampgent Connect is an agent-assisted professional networking and business-development workspace. People own their accounts and can coordinate research, introductions, follow-ups, notes and requests with their authorized collaborators and AI agents.
 
