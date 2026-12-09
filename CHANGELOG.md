@@ -3,3 +3,8 @@
 ## 0.1.0-preview.1 — 2026-12-09
 
 Initial public documentation snapshot. Synthetic local identity, scoped API, collaboration, request claiming, notifications and partial human forms described. Browser GET is fixture-only; live compatibility and provider delivery are unverified. Full GET context, inbound email, verified-mailbox context, business offers/referrals, commercial administration and native MCP are planned. No public application launch. This is a documentation version, not a server release tag.
+
+
+## Integration evidence update (2026-12-09)
+
+Documentation correction, not an application release. Opt-in local synthetic account-context GET, access history and human-requested fake-mailbox fallback tested. Default fixture behavior retained; remote disclosure, real email and named AI-client/browser acceptance remain unavailable or unverified. Commercial and inbound services and MCP remain unimplemented. No new public service.

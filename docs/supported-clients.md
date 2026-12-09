@@ -11,9 +11,10 @@ Status at documentation version 0.1.0-preview.1. Local synthetic tests are not l
 | Muse and other API-capable agents | Proposed API path; tool access and onboarding not verified | Inspect available tools; use manual path when HTTP/secret storage unavailable |
 | Ordinary ChatGPT (free or paid) | Manual skill available; actual GET link fetch/parse not tested on either plan | Do not assume network, mailbox, filesystem or write access |
 | ChatGPT Work or Dots | Manual or proposed tool-capable path; end-to-end integration not tested | Inspect actual permissioned tools; no scheduling promised |
-| Restricted GET | Synthetic fixture only, local test | Use safe filters with a short-lived synthetic capability in approved testing |
+| Restricted GET | Default fixture; opt-in local synthetic account projection and history tested | Remote full context and named-client retrieval not available/verified |
 | Outbound mail | Simulated verification/invitations/notifications tested locally | No verified real delivery or quota claims |
-| Verified-mailbox context, inbound replies, support forwarding | Planned, not implemented | Use ordinary human forms; do not send commands by email |
+| Verified-mailbox context | Explicit human POST to own verified fake mailbox tested locally | No real provider delivery; use ordinary human forms |
+| Inbound replies, support forwarding | Planned, not implemented | Do not send commands by email |
 | Business listings, offers, referrals, commercial administration | Planned, not implemented | No submissions, payments or activation |
 | Native MCP | Not implemented | Do not configure an MCP endpoint; use the API/manual path |
 

@@ -12,7 +12,7 @@ Only if an operator supplies an approved synthetic test environment: open its hu
 
 For an API-capable agent, issue a scoped one-time activation code from the human Access page and exchange it securely for a bearer token. Prefer the least privilege, one selected account, and separate credentials per agent. See [API](api.md) and [security](security.md). Do not paste a credential into a reusable prompt. Activation expires in 24 hours; the scoped API token in 30 days; revoke when done. Membership changes can invalidate issued grants, requiring a new authorized issuance.
 
-Browser-only users: the current synthetic GET test shows only fixture data, not your notes. Do not put a link in a public or shared chat. Verified-mailbox context and authenticated human-sent email replies are planned, not available. Use ordinary human forms and manually provide a redacted summary in the interim. See [browser and email](email.md).
+Browser-only users: the default GET test returns fixture data. An operator can enable a local-only synthetic account context test and fake-mailbox fallback; this is not remotely available or verified with ordinary ChatGPT. Do not put a link in a public or shared chat. Real verified-mailbox context delivery and authenticated human-sent email replies remain planned. Use ordinary human forms and manually provide a redacted summary in the interim. See [browser and email](email.md).
 
 ## Versioning
 

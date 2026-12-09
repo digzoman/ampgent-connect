@@ -16,4 +16,4 @@ Start with the free [AI B2B Networking Skill](https://github.com/digzoman/ampgen
 - [Directory and referrals](docs/referrals.md)
 - [Version history](CHANGELOG.md)
 
-The currently tested server capabilities are synthetic local workflows: identity and scoped credentials, shared account notes, network relationships, request coordination, and simulated notifications. Full private GET context, inbound email, business offers and referrals, and native MCP are not available in this preview. No signup, payment, referral reward or live integration is being offered by these repositories.
+The currently tested server capabilities are synthetic local workflows: identity and scoped credentials, shared account notes, network relationships, request coordination, and simulated notifications. An optional local-only synthetic context preview now supports account-data GET, access history and verified fake-mailbox delivery. Remote full private GET, real email delivery and inbound replies, business offers/referrals and native MCP remain unavailable. No signup, payment, referral reward or live integration is being offered by these repositories.
