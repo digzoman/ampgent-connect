@@ -11,6 +11,7 @@ Start with the free [AI B2B Networking Skill](https://github.com/digzoman/ampgen
 - [Getting started](docs/getting-started.md)
 - [Capabilities and client compatibility](docs/supported-clients.md)
 - [API and credential reference](docs/api.md)
+- [MCP tools](docs/mcp-tools.md)
 - [Permissions, privacy and limits](docs/security.md)
 - [Browser link and email interaction](docs/email.md)
 - [Directory and referrals](docs/referrals.md)
