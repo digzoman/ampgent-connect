@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Documentation only: MCP OAuth 2.1 (PKCE, dynamic registration, consent with role ceilings) exercised by the official MCP SDK and a ChatGPT Plus custom MCP server against a private synthetic deployment. No public endpoint, no real data.
+
 ## 0.1.0-preview.2 — 2026-12-09
 
 Documentation update, not an application release. Locally tested on synthetic data: referrals and directory with manual administration, authenticated inbound reply and support-forwarding logic (not enabled, provider authentication unverified), privacy export and deletion request, minimal MCP adapter, and Chromium checks of the human screens. No live service, real data, client interoperability or external delivery is claimed.
