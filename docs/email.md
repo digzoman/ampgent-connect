@@ -60,3 +60,5 @@ Generated from the server's command registry on 2026-12-10. `*` marks a required
 Read commands return `disabled` while real-account disclosure is switched off on the deployment. Write commands need the operator to enable email writes and are otherwise refused with `disabled`. A command that passes every check but is refused by policy produces an error receipt to your verified mailbox with a short code; mail that fails authentication produces nothing.
 
 A person can hold at most 10 active email command credentials. Credentials are refused while a deletion request is open.
+
+**Known limitation (hard-wrapped long values).** Mail clients wrap long lines. The parser joins wrapped lines, but it cannot tell a break in the middle of a very long word (for example a long URL inside a free-text value such as a note) from a break at a space, so such a value can gain a space. Identifiers and tokens are validated strictly and the command fails closed instead of using an altered value. Keep free-text values short, or add long links through a person's web session.
