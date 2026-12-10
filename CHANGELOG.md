@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Documentation only: MCP now 31 tools with OAuth, verified with ChatGPT Plus, Claude, Grok and Meta Muse on a private synthetic deployment; email command interface (HELP, NOTE, LINK) verified live with Gmail; Cloudflare user-agent note. No public endpoint, no real data.
+
 Documentation only: MCP OAuth 2.1 (PKCE, dynamic registration, consent with role ceilings) exercised by the official MCP SDK and a ChatGPT Plus custom MCP server against a private synthetic deployment. No public endpoint, no real data.
 
 ## 0.1.0-preview.2 — 2026-12-09
