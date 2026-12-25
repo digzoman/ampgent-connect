@@ -1,3 +1,9 @@
+> # These docs have moved
+>
+> The current documentation lives in the skill repository:
+> **https://github.com/digzoman/ampgent-connect-agent** (folder [`docs/`](https://github.com/digzoman/ampgent-connect-agent/tree/main/docs)).
+> This repository is kept only so older links still work. It is no longer updated.
+
 # Ampgent Connect
 
 **Development preview. No public application launch or production service is announced.** Documentation reflects the private synthetic deployment as of 2026-12-10.
